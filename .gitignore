@@ -1,0 +1,7 @@
+*.err
+*.log
+*.ibd
+*.pem
+my.ini
+my.ini.bak
+Data/
